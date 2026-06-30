@@ -27,7 +27,7 @@ model Song {
 
 model FavoriteSong {
   id        Int     @id @default(autoincrement())
-  userId    String  @default("anonymous")
+  userId    String
   songId    Int
   song      Song    @relation(fields: [songId], references: [id], onDelete: Cascade)
   createdAt DateTime @default(now())
